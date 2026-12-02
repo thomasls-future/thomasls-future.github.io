@@ -1,7 +1,17 @@
 ---
 layout: page
 ---
-<p class="post-meta">{{ page.year }}{% if page.status %} · {{ page.status }}{% endif %}</p>
+{% if page.cover %}<img class="hero" src="{{ page.cover | relative_url }}" alt="">{% endif %}
+{% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+<dl class="facts">
+  {% if page.year %}<div><dt>Year</dt><dd>{{ page.year }}</dd></div>{% endif %}
+  {% if page.role %}<div><dt>Role</dt><dd>{{ page.role }}</dd></div>{% endif %}
+  {% if page.status %}<div><dt>Status</dt><dd>{{ page.status }}</dd></div>{% endif %}
+  {% if page.stack %}<div><dt>Built with</dt><dd>{{ page.stack | join: ", " }}</dd></div>{% endif %}
+</dl>
 {{ content }}
-{% if page.repo %}<p><a href="{{ page.repo }}">View code →</a></p>{% endif %}
-{% if page.demo %}<p><a href="{{ page.demo }}">Live demo →</a></p>{% endif %}
+<p>
+  {% if page.repo %}<a href="{{ page.repo }}">View code →</a> {% endif %}
+  {% if page.demo %}<a href="{{ page.demo }}">Live demo →</a> {% endif %}
+  <a href="{{ '/projects/' | relative_url }}">← All projects</a>
+</p>
