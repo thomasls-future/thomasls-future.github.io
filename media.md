@@ -19,7 +19,7 @@ permalink: /media/
   </a>
 {% endfor %}
 </div>
-<p class="more"><a href="https://www.last.fm/user/your_lastfm_username">More on Last.fm →</a></p>
+<p class="more"><a href="https://www.last.fm/user/thomas_1972">More on Last.fm →</a></p>
 
 ## Watching
 {% assign newest = site.data.letterboxd.first %}
@@ -60,7 +60,7 @@ permalink: /media/
   </div>
 {% endfor %}
 </div>
-<p class="more"><a href="https://app.thestorygraph.com/profile/YOUR_USERNAME">More on StoryGraph →</a></p>
+<p class="more"><a href="https://app.thestorygraph.com/profile/thomasls">More on StoryGraph →</a></p>
 {% endif %}
 
 {% if site.data.playstation.size > 0 %}
