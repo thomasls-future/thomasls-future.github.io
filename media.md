@@ -3,7 +3,12 @@ layout: page
 title: Current Media
 permalink: /media/
 ---
+
 ## Listening
+{% assign latest = site.data.lastfm_recent.first %}
+{% if latest.blurb and latest.blurb != "" %}
+<blockquote>{{ latest.blurb }}<br><small>{{ latest.artist }} · <a href="https://www.last.fm/music/{{ latest.artist | url_encode }}">via Last.fm</a></small></blockquote>
+{% endif %}
 <div class="tiles tracks">
 {% for t in site.data.lastfm_recent limit:8 %}
   <a href="{{ t.url }}" class="tile">
@@ -14,9 +19,13 @@ permalink: /media/
   </a>
 {% endfor %}
 </div>
-<p class="more"><a href="https://www.last.fm/user/thomas_1972">More on Last.fm →</a></p>
+<p class="more"><a href="https://www.last.fm/user/your_lastfm_username">More on Last.fm →</a></p>
 
 ## Watching
+{% assign newest = site.data.letterboxd.first %}
+{% if newest.quote and newest.quote != "" %}
+<blockquote>“{{ newest.quote }}”<br><small>{{ newest.title }} · <a href="{{ newest.quote_url }}">via Wikiquote</a></small></blockquote>
+{% endif %}
 <div class="tiles films">
 {% for f in site.data.letterboxd limit:8 %}
   <a href="{{ f.link }}" class="tile">
@@ -28,3 +37,42 @@ permalink: /media/
 {% endfor %}
 </div>
 <p class="more"><a href="https://letterboxd.com/thomasls/">More on Letterboxd →</a></p>
+
+{% if site.data.storygraph.size > 0 %}
+## Reading
+{% assign current = site.data.storygraph | where: "Read Status", "currently-reading" %}
+{% assign done = site.data.storygraph | where: "Read Status", "read" | sort: "Last Date Read" | reverse %}
+<div class="tiles books">
+{% for b in current %}
+  <div class="tile">
+    <img src="https://covers.openlibrary.org/b/isbn/{{ b['ISBN/UID'] }}-M.jpg?default=false" alt="" loading="lazy" onerror="this.style.display='none'">
+    <span class="tile-title">{{ b['Title'] }}</span>
+    <small>{{ b['Authors'] }}</small>
+    <small>Reading now</small>
+  </div>
+{% endfor %}
+{% for b in done limit:8 %}
+  <div class="tile">
+    <img src="https://covers.openlibrary.org/b/isbn/{{ b['ISBN/UID'] }}-M.jpg?default=false" alt="" loading="lazy" onerror="this.style.display='none'">
+    <span class="tile-title">{{ b['Title'] }}</span>
+    <small>{{ b['Authors'] }}</small>
+    <small>{{ b['Last Date Read'] | date: "%b %-d, %Y" }}</small>
+  </div>
+{% endfor %}
+</div>
+<p class="more"><a href="https://app.thestorygraph.com/profile/YOUR_USERNAME">More on StoryGraph →</a></p>
+{% endif %}
+
+{% if site.data.playstation.size > 0 %}
+## Playing
+<div class="tiles games">
+{% for g in site.data.playstation limit:8 %}
+  <div class="tile">
+    {% if g.image != "" %}<img src="{{ g.image }}" alt="{{ g.name }}" loading="lazy">{% endif %}
+    <span class="tile-title">{{ g.name }}</span>
+    {% if g.hours %}<small>{{ g.hours }} hrs</small>{% endif %}
+    <small>{{ g.played | date: "%b %-d, %Y" }}</small>
+  </div>
+{% endfor %}
+</div>
+{% endif %}
