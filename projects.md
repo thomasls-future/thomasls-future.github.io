@@ -3,6 +3,8 @@ layout: page
 title: Projects
 permalink: /projects/
 ---
+Selected work in design, research, and strategy.
+
 {% assign sorted = site.projects | sort: "year" | reverse %}
 <div class="cards">
 {% for p in sorted %}
