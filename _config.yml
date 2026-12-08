@@ -1,41 +1,23 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
 # Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-
 title: My Name Is Thomas
 email: thomasls@gmail.com
-url: "https://thomasls-future.github.io"
 description: >-
-  Writing and projects by Thomas, plus what I'm listening to and watching.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "thomasls-future.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: # jekyllrb
-github_username: thomasls-future
-linkedin_username: thomasstricklnd       # the part after linkedin.com/in/
-bluesky_username: thomaslstrickland.bsky.social      # your full handle
+  Writing and projects by Thomas, plus what he's listening to and watching.
+baseurl: ""
+url: "https://thomasls-future.github.io"
 
+# Social + media usernames (used by the footer and the media page)
+github_username: thomasls-future
+linkedin_username: thomasstricklnd
+bluesky_username: thomaslstrickland.bsky.social
+lastfm_username: thomas_1972
+letterboxd_username: thomasls
+storygraph_username: thomasls
 
 # Build settings
 theme: minima
 plugins:
   - jekyll-feed
-  - jekyll-remote-theme   # only needed if you switch to a remote theme
 
 # Portfolio collection
 collections:
@@ -50,11 +32,12 @@ defaults:
   - scope: {path: "", type: "posts"}
     values: {layout: "post"}
 
-# Header nav (minima reads this)
+# Header navigation (minima reads this)
 header_pages:
   - about.markdown
   - projects.md
   - media.md
+  - sketches.md
 
 # Keep non-site files out of the build
 exclude:
@@ -63,25 +46,3 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor/
-
-
-
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
