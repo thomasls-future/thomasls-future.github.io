@@ -4,7 +4,7 @@
 
 /* ---------- Media page: shared tiles ---------- */
 .tiles { display: grid; gap: 14px 10px; margin-bottom: 8px; }
-.tile { display: block; text-decoration: none; line-height: 1.2; min-width: 0; }
+.tile, .tile:visited, .tile:hover { display: block; text-decoration: none; color: inherit; line-height: 1.2; min-width: 0; }
 .tile img, .tile .noart { display: block; width: 100%; border-radius: 3px; background: #ddd; }
 .tile-title { display: block; font-size: 0.72em; font-weight: 600; margin-top: 4px; overflow-wrap: anywhere; }
 .tile small { display: block; color: #828282; font-size: 0.65em; }
@@ -39,10 +39,11 @@
 
 /* ---------- Projects: index cards ---------- */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
-.card { display: flex; flex-direction: column; text-decoration: none; color: inherit; border: 1px solid #e8e8e8; border-radius: 6px; overflow: hidden; }
+.card, .card:visited, .card:hover { display: flex; flex-direction: column; text-decoration: none; color: inherit; border: 1px solid #e8e8e8; border-radius: 6px; overflow: hidden; }
 .card:hover { border-color: #2a7ae2; }
 .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 0; }
 .card-body { padding: 12px; display: flex; flex-direction: column; gap: 4px; }
+.card strong { font-size: 1.1em; }
 .card-meta, .card small { color: #828282; font-size: 0.8em; }
 .featured { grid-column: 1 / -1; }
 .featured img { aspect-ratio: 21 / 9; }
