@@ -7,7 +7,7 @@ permalink: /about/
 
 Hi, I'm Thomas. 
 
-I am an experienced UX and product design leader with over 20 years in the field, specializing in leveraging AI to synthesize data and develop functional requirements. Proven track record in user-centered design principles, audience research, and developing sophisticated process flows and customer journeys. Practiced and confident facilitator, particularly skilled at running collaborative workshops efficiently and effectively.
+I am an experienced UX and product design leader with over 20 years in the field, specializing in leveraging AI to synthesize data and develop functional requirements. A proven track record in user-centered design principles, audience research, developing sophisticated process flows and thoroughly documenting customer journeys. A practiced and confident facilitator, particularly skilled at running collaborative workshops efficiently and effectively.
 
 Put another way: 
 
