@@ -4,6 +4,20 @@ title: Current Media
 permalink: /media/
 ---
 
+{% if site.data.playstation.size > 0 %}
+## Playing
+<div class="tiles games">
+{% for g in site.data.playstation limit:8 %}
+  <div class="tile">
+    {% if g.image != "" %}<img src="{{ g.image }}" alt="{{ g.name }}" loading="lazy">{% endif %}
+    <span class="tile-title">{{ g.name }}</span>
+    {% if g.hours %}<small>{{ g.hours }} hrs</small>{% endif %}
+    <small>{{ g.played | date: "%b %-d, %Y" }}</small>
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+
 ## Listening
 {% assign latest = site.data.lastfm_recent.first %}
 {% if latest.blurb and latest.blurb != "" %}
@@ -19,7 +33,7 @@ permalink: /media/
   </a>
 {% endfor %}
 </div>
-<p class="more"><a href="https://www.last.fm/user/thomas_1972">More on Last.fm →</a></p>
+<p class="more"><a href="https://www.last.fm/user/{{ site.lastfm_username }}">More on Last.fm →</a></p>
 
 ## Watching
 {% assign newest = site.data.letterboxd.first %}
@@ -36,7 +50,7 @@ permalink: /media/
   </a>
 {% endfor %}
 </div>
-<p class="more"><a href="https://letterboxd.com/thomasls/">More on Letterboxd →</a></p>
+<p class="more"><a href="https://letterboxd.com/{{ site.letterboxd_username }}/">More on Letterboxd →</a></p>
 
 {% if site.data.storygraph.size > 0 %}
 ## Reading
@@ -60,19 +74,5 @@ permalink: /media/
   </div>
 {% endfor %}
 </div>
-<p class="more"><a href="https://app.thestorygraph.com/profile/thomasls">More on StoryGraph →</a></p>
-{% endif %}
-
-{% if site.data.playstation.size > 0 %}
-## Playing
-<div class="tiles games">
-{% for g in site.data.playstation limit:8 %}
-  <div class="tile">
-    {% if g.image != "" %}<img src="{{ g.image }}" alt="{{ g.name }}" loading="lazy">{% endif %}
-    <span class="tile-title">{{ g.name }}</span>
-    {% if g.hours %}<small>{{ g.hours }} hrs</small>{% endif %}
-    <small>{{ g.played | date: "%b %-d, %Y" }}</small>
-  </div>
-{% endfor %}
-</div>
+{% if site.storygraph_username != "" %}<p class="more"><a href="https://app.thestorygraph.com/profile/{{ site.storygraph_username }}">More on StoryGraph →</a></p>{% endif %}
 {% endif %}
