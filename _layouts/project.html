@@ -7,7 +7,7 @@ layout: page
   {% if page.year %}<div><dt>Year</dt><dd>{{ page.year }}</dd></div>{% endif %}
   {% if page.role %}<div><dt>Role</dt><dd>{{ page.role }}</dd></div>{% endif %}
   {% if page.status %}<div><dt>Status</dt><dd>{{ page.status }}</dd></div>{% endif %}
-  {% if page.stack %}<div><dt>Built with</dt><dd>{{ page.stack | join: ", " }}</dd></div>{% endif %}
+  {% if page.tags %}<div><dt>Tags</dt><dd>{{ page.tags | join: ", " }}</dd></div>{% endif %}
 </dl>
 {{ content }}
 <p>
