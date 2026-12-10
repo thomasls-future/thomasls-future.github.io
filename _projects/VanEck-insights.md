@@ -8,9 +8,6 @@ status: Shipped
 tags: [User Research, Experience Design]
 cover: /assets/img/vaneck_placeholder.png
 ---
-<!-- PLACEHOLDER: replace everything below with the real case study. -->
-![Redesigned Insights for VanEck](/assets/img/vaneck_placeholder.png "Redesigned Insights for VanEck")
-
 ## The Ask
 
 VanEck wanted to make a name for themselves in the over-crowded financial insights space. “We want to be Bloomberg” is what the client said, and I took that and ran with it. 
