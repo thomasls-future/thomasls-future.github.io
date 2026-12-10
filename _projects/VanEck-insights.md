@@ -6,7 +6,7 @@ year: 2021
 role: Experience design
 status: Shipped
 tags: [User Research, Experience Design]
-cover: /assets/img/usps-cover.jpg
+cover: /assets/img/vaneck_placeholder.png
 ---
 <!-- PLACEHOLDER: replace everything below with the real case study. -->
 
@@ -27,3 +27,9 @@ The challenges I faced centered on finding a balance between restraint and exces
 ## Outcome
 
 My solution? Borrow heavily from practices in online news media, leveraging modules and containers of various sizes to maintain a “headline-driven” look and feel. Give customers the means of drilling down to the news that mattered most. Use conditional alerts sparingly, surgically. And the introduction of an elegant modal assistant.
+
+## Artifacts
+
+A [VanEck Styleguide](https://drive.google.com/file/d/11cgjzCqOfqLZRra2lih79kwjAi0GGeep/view).
+A [VanEck Component Breakdown](https://drive.google.com/file/d/1Lx_mpT9iEcpQC6z7B7jQvZndiWluPYXm/view).
+[VanEck Design Documents](https://drive.google.com/file/d/1vdHF6pGht2CTrvYmaq3gH2glsQDg-vZA/view). 
