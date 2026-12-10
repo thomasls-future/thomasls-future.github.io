@@ -9,6 +9,7 @@ tags: [User Research, Experience Design]
 cover: /assets/img/vaneck_placeholder.png
 ---
 <!-- PLACEHOLDER: replace everything below with the real case study. -->
+![Redesigned Insights for VanEck](/assets/img/vaneck_placeholder.png "Redesigned Insights for VanEck")
 
 ## The Ask
 
