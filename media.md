@@ -18,6 +18,7 @@ permalink: /media/
 </div>
 {% endif %}
 
+{% if site.data.lastfm_recent.size > 0 %}
 ## Listening
 {% assign latest = site.data.lastfm_recent.first %}
 {% if latest.blurb and latest.blurb != "" %}
@@ -34,6 +35,7 @@ permalink: /media/
 {% endfor %}
 </div>
 <p class="more"><a href="https://www.last.fm/user/{{ site.lastfm_username }}">More on Last.fm →</a></p>
+{% endif %}
 
 ## Watching
 {% assign newest = site.data.letterboxd.first %}
