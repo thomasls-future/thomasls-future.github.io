@@ -34,10 +34,10 @@ defaults:
 
 # Header navigation (minima reads this)
 header_pages:
-  - blog.md
   - projects.md
   - media.md
   - sketches.md
+  - blog.md
 
 # Keep non-site files out of the build
 exclude:
