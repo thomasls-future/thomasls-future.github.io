@@ -28,6 +28,6 @@ My solution? Borrow heavily from practices in online news media, leveraging modu
 
 ## Artifacts
 
-A [VanEck Styleguide](https://drive.google.com/file/d/11cgjzCqOfqLZRra2lih79kwjAi0GGeep/view).
-A [VanEck Component Breakdown](https://drive.google.com/file/d/1Lx_mpT9iEcpQC6z7B7jQvZndiWluPYXm/view).
-[VanEck Design Documents](https://drive.google.com/file/d/1vdHF6pGht2CTrvYmaq3gH2glsQDg-vZA/view). 
+- A [VanEck Styleguide](https://drive.google.com/file/d/11cgjzCqOfqLZRra2lih79kwjAi0GGeep/view).
+- A [VanEck Component Breakdown](https://drive.google.com/file/d/1Lx_mpT9iEcpQC6z7B7jQvZndiWluPYXm/view).
+- [VanEck Design Documents](https://drive.google.com/file/d/1vdHF6pGht2CTrvYmaq3gH2glsQDg-vZA/view). 
