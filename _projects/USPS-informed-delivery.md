@@ -3,9 +3,10 @@ title: USPS / Informed Delivery
 summary: How do you design the app of the future for an actual legend?
 description: Laying the groundwork for Informed Delivery
 year: 2017
+role: Experience Design
 status: Active
 tags: [User Research, Experience Design]
-cover: 
+cover: /assets/img/usps-cover.png
 ---
 ## The Ask
 In the winter of 2016/2017, I led a team at MRM//McCann tasked with providing a new direction for USPS's online efforts. 
