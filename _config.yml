@@ -34,7 +34,7 @@ defaults:
 
 # Header navigation (minima reads this)
 header_pages:
-  - about.markdown
+  - blog.md
   - projects.md
   - media.md
   - sketches.md
