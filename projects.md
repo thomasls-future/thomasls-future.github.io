@@ -9,6 +9,12 @@ A stack of wireframes or an archived presentation, they say “This Was Done,”
 
 Take a look, check out the details, then ask me some questions.
 
+## My Résumé
+
+[This is me on paper.]({{ "/assets/pdf/ThomasLStrickland_Resume_12092026b.pdf" | relative_url }}) 
+
+## My Work
+
 {% assign sorted = site.projects | sort: "year" | reverse %}
 <div class="cards">
 {% for p in sorted %}
