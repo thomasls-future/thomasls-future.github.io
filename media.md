@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Too Many Movie
+title: Movies!
 permalink: /media/
 ---
 
