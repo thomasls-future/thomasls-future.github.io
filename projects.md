@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Projects
+title: A Portfolio
 permalink: /projects/
 ---
 The heart of experience strategy and design is storytelling, and those stories need a storyteller. (Like me, for instance.)
