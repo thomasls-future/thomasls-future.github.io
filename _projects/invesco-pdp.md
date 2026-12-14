@@ -26,6 +26,6 @@ To gain an understanding of how this PDP needed to work, we needed to understand
 
 ## Artifacts
 
-- [Invesco PDP / Final Define Document] (https://drive.google.com/file/d/1GNx1qGnOXFZwgSbwySP-pTZP_eFxsd12/view?usp=sharing)
-- [Invesco User Journey How-To Guide] (https://drive.google.com/file/d/1YoEJvXlPmUSlqMt9jJMg5FFb1D_Xnmqm/view?usp=sharing)
+- [Invesco PDP / Final Define Document](https://drive.google.com/file/d/1GNx1qGnOXFZwgSbwySP-pTZP_eFxsd12/view?usp=sharing)
+- [Invesco User Journey How-To Guide](https://drive.google.com/file/d/1YoEJvXlPmUSlqMt9jJMg5FFb1D_Xnmqm/view?usp=sharing)
 
