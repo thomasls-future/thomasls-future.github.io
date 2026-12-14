@@ -3,7 +3,11 @@ layout: page
 title: Projects
 permalink: /projects/
 ---
-Selected work in design, research, and strategy.
+The heart of experience strategy and design is storytelling, and those stories need a storyteller. (Like me, for instance.)
+
+A stack of wireframes or an archived presentation, they say “This Was Done,” but they don’t always communicate why or how or where things went wrong before they went right.
+
+Take a look, check out the details, then ask me some questions.
 
 {% assign sorted = site.projects | sort: "year" | reverse %}
 <div class="cards">
