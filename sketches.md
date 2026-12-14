@@ -1,8 +1,12 @@
 ---
 layout: page
-title: Sketches
+title: Sketches of Ghosts
 permalink: /sketches/
 ---
+## Who are these ghosts?
+
+In October 2024, I took on the minor challenge of doing a daily sketch for [Inktober](https://inktober.com). The first was what I called a "Concerned Ghost," and I stuck with the theme as the month went on.
+
 {% assign files = site.static_files | where_exp: "f", "f.path contains '/assets/sketches/'" | sort: "path" | reverse %}
 <div class="gallery">
 {% for f in files %}
