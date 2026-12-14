@@ -37,7 +37,7 @@ permalink: /media/
 <p class="more"><a href="https://www.last.fm/user/{{ site.lastfm_username }}">More on Last.fm →</a></p>
 {% endif %}
 
-## Movies, Now More Than Ever!
+## Now More Than Ever!
 {% assign newest = site.data.letterboxd.first %}
 {% if newest.quote and newest.quote != "" %}
 <blockquote>“{{ newest.quote }}”<br><small>{{ newest.title }} · <a href="{{ newest.quote_url }}">via Wikiquote</a></small></blockquote>
