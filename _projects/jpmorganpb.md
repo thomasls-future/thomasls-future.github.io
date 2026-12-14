@@ -30,3 +30,6 @@ Focus their digital ecosystem on lead acquisition and provide contributors with 
 ## Artifacts
 
 - [JP Morgan Private Bank / Case Study](https://drive.google.com/file/d/19EMz6KkPvHQwYpBdptdvuyhInCPLibep/view?usp=sharing)
+- [JP Morgan Private Bank / Talking Points](https://drive.google.com/file/d/1Sqk8_TtqM6l595Bv6oxFuKsUbW9WMxen/view?usp=sharing)
+- [JP Morgan Private Bank / Requirements Document](https://drive.google.com/file/d/1hsquH1XUH-NU8aLrNkci5OdRJgjkZ7Xv/view?usp=sharing)
+
