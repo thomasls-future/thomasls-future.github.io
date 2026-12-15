@@ -5,7 +5,7 @@ description: Laying the groundwork for Informed Delivery
 year: 2017
 role: Experience Design
 status: Active
-tags: [User Research, Experience Design]
+tags: [Experience Design]
 cover: /assets/img/usps-cover.png
 ---
 ## The Ask
