@@ -5,7 +5,7 @@ description: Standing out in an over-crowded financial insights ecosystem.
 year: 2021
 role: Experience design
 status: Shipped
-tags: [User Research, Experience Design]
+tags: [Experience Design]
 cover: /assets/img/vaneck_placeholder.png
 ---
 ## The Ask
