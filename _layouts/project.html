@@ -5,9 +5,8 @@ layout: page
 {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
 <dl class="facts">
   {% if page.year %}<div><dt>Year</dt><dd>{{ page.year }}</dd></div>{% endif %}
-  {% if page.role %}<div><dt>Role</dt><dd>{{ page.role }}</dd></div>{% endif %}
   {% if page.status %}<div><dt>Status</dt><dd>{{ page.status }}</dd></div>{% endif %}
-  {% if page.tags %}<div><dt>Tags</dt><dd>{{ page.tags | join: ", " }}</dd></div>{% endif %}
+  {% if page.tags %}<div><dt>Role</dt><dd>{{ page.tags | join: ", " }}</dd></div>{% endif %}
 </dl>
 {{ content }}
 <p>
