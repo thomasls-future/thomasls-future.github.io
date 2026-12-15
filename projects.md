@@ -3,11 +3,16 @@ layout: page
 title: A Portfolio
 permalink: /projects/
 ---
-The heart of experience strategy and design is storytelling, and those stories need a storyteller. (Like me, for instance.)
+## How I Do What I Do
 
-A stack of wireframes or an archived presentation, they say “This Was Done,” but they don’t always communicate why or how or where things went wrong before they went right.
-
-Take a look, check out the details, then ask me some questions.
+- I am ferociously dedicated to the application and appreciation of human-centric design and design thinking as a practice.
+- I am able to view a project holistically, taking into account not only design but the need for thorough discovery and healthy engagement with delivery. 
+- I am devoted to clarity and understanding as a key foundation of experience and product design.
+- I believe that nobody does this kind of work alone, we only succeed if we're in it together: business, design, product, and engineering.
+- I am adept at interrogating and mapping complicated processes, accounting for variations and perspectives.
+- I am forever interested in the viewpoints and experiences of others.
+- I am skilled at knowing when a design or discovery effort can be trusted (in whole or in part) to AI, and when it needs to be handled directly through hands-on work.
+- I am drawn towards mentorship as an integral part of a senior designer's role.
 
 ## My Résumé
 
