@@ -3,9 +3,9 @@ title: Bank of America / Solution Finder Survey
 summary: “Building a better small business solution”
 description: An extensive survey effort to adapt and improve Solution Finder.
 year: 2022
-role: User Research
+role: User Research, Experience Design
 status: Complete
-tags: [User Research]
+tags: [User Research, Experience Design]
 cover: /assets/img/boasf-cover.png
 ---
 <!-- PLACEHOLDER: replace everything below with the real case study. -->
