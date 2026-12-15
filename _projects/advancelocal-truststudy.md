@@ -3,7 +3,7 @@ title: Advance Local / Trust Study
 summary: “How do you present the news in a way people trust?”
 description: An extensive survey-based effort to measure trust in online news.
 year: 2020
-role: Experience Research
+role: User Research
 status: Complete
 tags: [User Research]
 cover: /assets/img/advancelocal-cover.png
