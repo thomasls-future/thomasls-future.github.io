@@ -5,7 +5,7 @@ description: A website overhaul and redesign.
 year: 2021
 role: Experience Design
 status: Active
-tags: [Software, Running]
+tags: [Experience Design]
 cover: /assets/img/skillsurvey-cover.png
 ---
 <!-- PLACEHOLDER: replace everything below with the real story. -->
