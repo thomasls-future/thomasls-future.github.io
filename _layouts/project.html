@@ -8,6 +8,7 @@ layout: page
   {% if page.status %}<div><dt>Status</dt><dd>{{ page.status }}</dd></div>{% endif %}
   {% if page.tags %}<div><dt>Role</dt><dd>{{ page.tags | join: ", " }}</dd></div>{% endif %}
 </dl>
+{% include slideshow.html %}
 {{ content }}
 <p>
   {% if page.repo %}<a href="{{ page.repo }}">View code →</a> {% endif %}
