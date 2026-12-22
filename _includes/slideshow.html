@@ -1,0 +1,52 @@
+{% if page.slides and page.slides.size > 0 %}
+<section class="slideshow" aria-roledescription="carousel" aria-label="{{ page.title }} slideshow">
+  <div class="slides" tabindex="0">
+    {% for s in page.slides %}
+    <article class="slide" role="group" aria-roledescription="slide" aria-label="Slide {{ forloop.index }} of {{ forloop.length }}">
+      <h2 class="slide-title">{{ s.headline }}</h2>
+      {% if s.text %}<p class="slide-text">{{ s.text }}</p>{% endif %}
+      {% if s.link %}<p class="slide-link"><a href="{% if s.link contains '://' %}{{ s.link }}{% else %}{{ s.link | relative_url }}{% endif %}">{{ s.link_text | default: "Learn more" }} →</a></p>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  <div class="slide-controls">
+    <button type="button" class="slide-btn" data-dir="-1" aria-label="Previous slide">←</button>
+    <span class="slide-count" aria-live="polite"></span>
+    <button type="button" class="slide-btn" data-dir="1" aria-label="Next slide">→</button>
+  </div>
+</section>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll(".slideshow").forEach(function (box) {
+    var track = box.querySelector(".slides");
+    var slides = box.querySelectorAll(".slide");
+    var count = box.querySelector(".slide-count");
+    var prev = box.querySelector('[data-dir="-1"]');
+    var next = box.querySelector('[data-dir="1"]');
+    box.classList.add("js");
+
+    function index() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function update() {
+      var i = index();
+      count.textContent = (i + 1) + " / " + slides.length;
+      prev.disabled = i <= 0;
+      next.disabled = i >= slides.length - 1;
+    }
+    function go(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? "auto" : "smooth" });
+    }
+
+    prev.addEventListener("click", function () { go(index() - 1); });
+    next.addEventListener("click", function () { go(index() + 1); });
+    track.addEventListener("scroll", function () { window.requestAnimationFrame(update); });
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(index() + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(index() - 1); }
+    });
+    update();
+  });
+})();
+</script>
+{% endif %}
