@@ -64,3 +64,20 @@
 
 .pdf-embed { height: 80vh; min-height: 480px; margin-bottom: 8px; }
 .pdf-embed object { width: 100%; height: 100%; border: 1px solid #e8e8e8; border-radius: 4px; }
+
+.slideshow { margin: 0 0 28px; }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; border: 1px solid #e8e8e8; border-radius: 6px; background: #f6f8fa; }
+.slides::-webkit-scrollbar { display: none; }
+.slides:focus-visible { outline: 2px solid #2a7ae2; outline-offset: 2px; }
+.slide { flex: 0 0 100%; box-sizing: border-box; scroll-snap-align: start; min-height: 220px; padding: 32px 28px; display: flex; flex-direction: column; justify-content: center; }
+.slideshow .slide-title { margin: 0 0 10px; font-size: 1.6em; line-height: 1.2; }
+.slide-text { margin: 0; font-size: 1.05em; color: #424242; }
+.slide-link { margin: 14px 0 0; }
+
+.slide-controls { display: none; align-items: center; justify-content: center; gap: 14px; margin-top: 10px; }
+.slideshow.js .slide-controls { display: flex; }
+.slide-btn { -webkit-appearance: none; appearance: none; width: 36px; height: 36px; border: 1px solid #e8e8e8; border-radius: 50%; background: #fff; color: #111; font: inherit; cursor: pointer; }
+.slide-btn:hover:not(:disabled) { border-color: #2a7ae2; }
+.slide-btn:disabled { opacity: 0.35; cursor: default; }
+.slide-btn:focus-visible { outline: 2px solid #2a7ae2; outline-offset: 2px; }
+.slide-count { min-width: 3.5em; text-align: center; font-size: 0.85em; color: #828282; }
