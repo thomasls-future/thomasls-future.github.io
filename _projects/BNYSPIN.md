@@ -7,18 +7,6 @@ role: Experience Design / User Research / Workshop Facilitation
 status: Ongoing
 tags: [Experience Design, User Research, Workshop Facilitation]
 cover: /assets/img/SPINwall.png
-
-slides:
-  - headline: "The problem"
-    text: "Every plan broke the first time a meeting moved."
-  - headline: "The approach"
-    text: "Schedule the gaps around the calendar, not the runs."
-    link: /projects/usps-informed-delivery/
-    link_text: "A related project"
-  - headline: "The result"
-    text: "Placeholder text for the outcome."
-    link: https://github.com/thomasls-future
-    link_text: "See the code"
 ---
 <!-- PLACEHOLDER: replace everything below with the real case study. -->
 
